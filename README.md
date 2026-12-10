@@ -4,7 +4,7 @@ Convierte tu teléfono en una **bocina inalámbrica de tu PC**. Ves una películ
 
 ## Cómo se usa (sin saber de programación)
 
-1. Descarga **`PhoneSpeaker.exe`** de la pestaña **Releases** (a la derecha).
+1. Descarga **`PhoneSpeaker.exe`** de este repo (está en la lista de archivos, arriba; también en [Releases](https://github.com/yoanlopez500-wq/phone-speaker/releases/tag/v1.0.0)).
 2. Haz doble clic en el archivo en tu PC (Windows 10 u 11).
 3. Si Windows pregunta por el firewall, pulsa **Permitir**: si no, el teléfono no podrá conectarse.
 4. En la ventana negra verás direcciones como `http://192.168.1.5:8080`. Abre una de esas en el navegador de tu teléfono (Chrome). **La PC y el teléfono tienen que estar en el mismo Wi-Fi.**
